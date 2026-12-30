@@ -12,7 +12,7 @@ from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from dibujos import COLOR, DEFINICIONES, FONDO, TINTA, ZONAS
+from colores import COLOR, DEFINICIONES, FONDO, TINTA, ZONAS
 from fuente import lineas_sin_traza
 from toy import CAPACIDAD, FARMACIAS, Q1, Q2, R, Punto, cuadras, nombres
 from vpf import VPF, Hoja, fuerza_bruta

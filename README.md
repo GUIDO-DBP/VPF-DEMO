@@ -27,7 +27,6 @@ Solo los gráficos de `experimentos.py` necesitan `pip install matplotlib`.
 | `python pruebas.py` | Comprueba el toy example y 120 bosques al azar contra fuerza bruta |
 | `python demo.py` | Abre la demo en el navegador (sin internet). Se cierra con Ctrl + C |
 | `python experimentos.py` | Mide VPF, VPT y fuerza bruta; tarda alrededor de un minuto |
-| `python generar_presentacion.py` | Genera `presentacion.html` y `presentacion.pdf` con Edge o Chrome |
 
 ## Archivos
 
@@ -38,8 +37,9 @@ Solo los gráficos de `experimentos.py` necesitan `pip install matplotlib`.
 | `pruebas.py` | Pruebas |
 | `experimentos.py`, `graficos.py` | Mediciones y gráficos, en la carpeta `resultados` |
 | `demo.py`, carpeta `demo` | Servidor local y página de la demo |
-| `generar_presentacion.py`, `dibujos.py`, `fuente.py` | Generan las diapositivas |
-| Carpeta `capturas` | Capturas de la demo, las pruebas y los experimentos que van al final de las diapositivas |
+| `colores.py`, `fuente.py` | Los usa la demo: colores de las zonas y lectura del código de `vpf.py` |
+| `presentacion.pdf` | Diapositivas |
+| Carpeta `capturas` | Capturas de la demo, las pruebas y los experimentos |
 
 ## Resultados principales
 
@@ -56,7 +56,7 @@ El toy example usa la distancia en cuadras. El VPF no siempre gana: con radios c
 
 ## Presentación
 
-Las diapositivas están en [presentacion.pdf](presentacion.pdf). Para pasarlas en pantalla, abrir `presentacion.html`. Flechas o espacio para avanzar, `f` para pantalla completa.
+Las diapositivas están en [presentacion.pdf](presentacion.pdf).
 
 ## Límites
 
